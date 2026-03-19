@@ -1,4 +1,5 @@
 # Urban Stormwater Runoff Risk Mapping
+![Stormwater Runoff Map](urban_runoff_map.jpg)
 
 ## Overview
 This project identifies potential **Stormwater Hotspots**—areas where significant hydrological drainage intersects with high-density urban surfaces. By isolating areas where pavement and concrete are immediately adjacent to high-volume drainage flows, this tool highlights opportunity zones for structural Best Management Practices (BMPs).
